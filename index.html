@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lotus Elise vs Lamborghini Gallardo</title>
+
+    <!-- Thumbnail (this is what friends see when you send the link) -->
+    <meta property="og:title" content="Lotus Elise vs Lamborghini Gallardo">
+    <meta property="og:description" content="The results are insane 🔥">
+    <meta property="og:image" content="https://joeyStruchlak.github.io/lotus-vs-lambo/lotus.jpg">
+    <meta property="og:type" content="article">
+    <meta property="twitter:card" content="summary_large_image">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Impact&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            color: #fff;
+            font-family: 'Impact', sans-serif;
+            text-align: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .gorilla {
+            max-width: 98%;
+            max-height: 65vh;
+            height: auto;
+            width: auto;
+            border: 12px solid #111;
+            box-shadow: 0 0 80px rgba(255, 0, 0, 0.7);
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .gorilla:hover {
+            transform: scale(1.05) rotate(2deg);
+            box-shadow: 0 0 120px rgba(255, 50, 50, 0.9);
+        }
+
+        .text {
+            font-size: clamp(2.5rem, 9vw, 5rem);
+            line-height: 1.05;
+            margin: 20px 0 10px;
+            text-shadow: 5px 5px 0 #000;
+            padding: 0 20px;
+        }
+
+        .win {
+            color: #ffcc00;
+        }
+
+        .disrespect {
+            font-size: clamp(1.4rem, 5vw, 2.8rem);
+            color: #ff4444;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <img src="lambo.jpg" alt="Northcut for the WIN" class="gorilla">
+
+    <div class="text win">NORTHCUT FOR THE WIN BRO 😂</div>
+    <div class="text disrespect">Click the image for maximum disrespect</div>
+
+    <script>
+        document.querySelector('.gorilla').addEventListener('click', () => {
+            alert("🖕 GOTCHA BROOOOOOO");
+        });
+    </script>
+</body>
+
+</html>
