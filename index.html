@@ -24,7 +24,7 @@
             color: #fff;
             font-family: 'Impact', sans-serif;
             text-align: center;
-            height: 100vh;
+            min-height: 100vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -34,13 +34,14 @@
 
         .gorilla {
             max-width: 98%;
-            max-height: 65vh;
+            max-height: 55vh;
             height: auto;
             width: auto;
             border: 12px solid #111;
             box-shadow: 0 0 80px rgba(255, 0, 0, 0.7);
             cursor: pointer;
             transition: all 0.4s ease;
+            margin-bottom: 15px;
         }
 
         .gorilla:hover {
@@ -49,11 +50,12 @@
         }
 
         .text {
-            font-size: clamp(2.5rem, 9vw, 5rem);
+            font-size: clamp(2.2rem, 8.5vw, 4.8rem);
             line-height: 1.05;
-            margin: 20px 0 10px;
+            margin: 12px 0;
             text-shadow: 5px 5px 0 #000;
-            padding: 0 20px;
+            padding: 0 15px;
+            width: 100%;
         }
 
         .win {
@@ -61,9 +63,16 @@
         }
 
         .disrespect {
-            font-size: clamp(1.4rem, 5vw, 2.8rem);
+            font-size: clamp(1.3rem, 5.5vw, 2.6rem);
             color: #ff4444;
             margin-top: 15px;
+        }
+
+        /* Extra safety for small mobile screens */
+        @media (max-height: 700px) {
+            .gorilla {
+                max-height: 48vh;
+            }
         }
     </style>
 </head>
